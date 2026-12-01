@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gahyun Park | Political Science, University of Georgia</title>
+  <meta name="description" content="Gahyun Park is a Ph.D. student in Political Science at the University of Georgia. Her research focuses on American politics, political polarization, public opinion, and gender politics.">
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #5b6770;
+      --line: #dde2e6;
+      --accent: #ba0c2f;   /* UGA red */
+      --bg: #fbfbfa;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.5rem; }
+
+    header { border-bottom: 1px solid var(--line); }
+    nav { display: flex; gap: 1.5rem; flex-wrap: wrap; padding: 1rem 0; font-family: system-ui, sans-serif; font-size: 0.95rem; }
+    nav a { color: var(--ink); text-decoration: none; }
+    nav a:hover { color: var(--accent); }
+
+    .hero { display: flex; gap: 2.2rem; align-items: center; padding: 3rem 0 2.5rem; }
+    .photo {
+      flex: 0 0 auto; width: 190px; height: 190px; border-radius: 50%;
+      overflow: hidden; background: #e8ecef; display: flex;
+      align-items: center; justify-content: center;
+      font-family: system-ui, sans-serif; font-size: 3rem; color: var(--muted);
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    h1 { margin: 0 0 0.2rem; font-size: 2.3rem; line-height: 1.2; font-weight: 600; }
+    .pron { color: var(--muted); font-size: 0.95rem; font-style: italic; margin: 0 0 0.6rem; }
+    .role { margin: 0; font-size: 1.1rem; }
+    .role span { color: var(--muted); display: block; font-size: 1rem; }
+    .links { margin-top: 1rem; font-family: system-ui, sans-serif; font-size: 0.95rem; display: flex; gap: 1.1rem; flex-wrap: wrap; }
+
+    section { padding: 1.6rem 0; border-top: 1px solid var(--line); }
+    h2 { margin: 0 0 0.8rem; font-family: system-ui, sans-serif; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+    p { margin: 0 0 1rem; }
+    ul.plain { list-style: none; margin: 0; padding: 0; }
+    ul.plain li { margin-bottom: 0.7rem; }
+    ul.plain .sub { color: var(--muted); display: block; font-size: 0.95rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; margin: 0; list-style: none; font-family: system-ui, sans-serif; font-size: 0.9rem; }
+    .tags li { border: 1px solid var(--line); background: #fff; padding: 0.25rem 0.75rem; border-radius: 999px; }
+    .button { display: inline-block; font-family: system-ui, sans-serif; font-size: 0.95rem; background: var(--accent); color: #fff; padding: 0.55rem 1.1rem; border-radius: 6px; text-decoration: none; }
+    .button:hover { background: #8f0a24; }
+
+    footer { padding: 2rem 0 3rem; font-family: system-ui, sans-serif; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--line); }
+
+    @media (max-width: 640px) {
+      .hero { flex-direction: column; text-align: center; padding-top: 2rem; }
+      .links { justify-content: center; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#cv">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="photo" aria-hidden="false">
+        <!-- Put your photo in this folder as photo.jpg. If the file is missing, the initials below are shown. -->
+        <img src="photo.jpg" alt="Portrait of Gahyun Park" onerror="var p=this.parentNode; this.remove(); p.textContent='GP';">
+      </div>
+      <div>
+        <h1>Gahyun Park</h1>
+        <p class="pron">pronounced "gah-hyeon" &middot; she/her</p>
+        <p class="role">Ph.D. Student, Political Science
+          <span>Department of Political Science, School of Public and International Affairs<br>University of Georgia</span>
+        </p>
+        <div class="links">
+          <a href="mailto:GaHyun.Park1@uga.edu">Email</a>
+          <a href="GaHyun_Park_CV.pdf">CV (PDF)</a>
+          <a href="https://www.linkedin.com/in/ga-hyun-park-b85040433/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a Ph.D. student in the Department of Political Science at the University of Georgia, supported by the UGA Graduate School Doctoral Fellowship and the SPIA Dean's Scholarship. My research focuses on American politics, political psychology, and voting behavior, with a particular interest in political and affective polarization.</p>
+      <p>I study why citizens who value democracy sometimes tolerate rule-bending. My doctoral research aims to develop a political-psychology framework that explains how short-term affective pressures and elite cues lead citizens to rationalize norm violations and tolerate democratic backsliding.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research Interests</h2>
+      <ul class="tags">
+        <li>American Politics</li>
+        <li>Public Opinion and Voting Behavior</li>
+        <li>Political Psychology</li>
+        <li>Political Polarization</li>
+        <li>Gender Politics</li>
+        <li>Methodology</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="plain">
+        <li>Ph.D., Political Science and International Affairs, University of Georgia (2026&ndash;Present)</li>
+        <li>M.A., Political Science, Seoul National University (2022)</li>
+        <li>B.A., Political Science and International Relations, Sookmyung Women's University (2020)</li>
+      </ul>
+    </section>
+
+    <section id="cv">
+      <h2>Curriculum Vitae</h2>
+      <p><a class="button" href="GaHyun_Park_CV.pdf">Download my CV (PDF)</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Last updated December 2026</div>
+  </footer>
+</body>
+</html>
